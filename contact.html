@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>L.A.S. Indoor Percussion | Contact</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <span class="brand-badge" aria-hidden="true"></span>
+          L.A.S. Indoor Percussion
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="shows.html">Shows</a>
+          <a href="techniques.html">Techniques</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="container">
+        <h1>Contact / Audition Interest</h1>
+        <p>
+          Interested in L.A.S. Indoor Percussion? Send your info below and
+          include any performance media.
+        </p>
+
+        <!-- 
+        Attribute: novalidate
+        MDN: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form#novalidate
+
+        Description:
+        The novalidate attribute disables the browser's built-in form validation.
+
+        Usage in this project:
+        Applied to the main form element.
+        -->
+
+        <form action="#" method="post" novalidate>
+          <!-- 
+          Element: <fieldset>
+          MDN: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset
+
+          Description:
+          The <fieldset> element groups related form controls together.
+
+          Usage in this project:
+          Used to separate Contact Information and Audition Materials
+          into structured sections within the form.
+          -->
+
+          <fieldset>
+            <!-- 
+            Element: <legend>
+            MDN: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/legend
+
+            Description:
+            The <legend> element provides a caption for a <fieldset>.
+
+            Usage in this project:
+            Used to label each section of the audition/contact form.
+            -->
+
+            <legend>Contact Info</legend>
+
+            <div>
+              <label for="name">Name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                placeholder="First and last name"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="email">Email</label>
+              <!-- 
+              Attribute: pattern
+              MDN: https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/pattern
+
+              Description:
+              The pattern attribute defines a regular expression that input
+              values must match.
+
+              Usage in this project:
+              Used on the email input field to demonstrate validation formatting.
+              -->
+
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="name@example.com"
+                pattern=".+@.+\..+"
+                required
+              />
+              <p class="help">Example format: name@example.com</p>
+            </div>
+
+            <div>
+              <label for="instrument">Instrument</label>
+              <select id="instrument" name="instrument" required>
+                <option value="">Select one</option>
+                <option value="snare">Snare</option>
+                <option value="tenors">Tenors</option>
+                <option value="bass">Bass</option>
+                <option value="cymbals">Cymbals</option>
+                <option value="front_ensemble">Front Ensemble</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Audition Materials</legend>
+
+            <div>
+              <label for="experience">Experience (optional)</label>
+              <select id="experience" name="experience">
+                <option value="">Select one</option>
+                <option value="beginner">Beginner (0-1 year)</option>
+                <option value="intermediate">Intermediate (2-3 years)</option>
+                <option value="advanced">Advanced (4+ years)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="links">Video links (optional)</label>
+              <textarea
+                id="links"
+                name="links"
+                rows="4"
+                placeholder="Paste YouTube / Drive links here..."
+              ></textarea>
+            </div>
+
+            <div>
+              <label for="media">Upload media (optional)</label>
+              <!-- 
+              Attribute: multiple
+              MDN: https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/multiple
+
+              Description:
+              The multiple attribute allows users to select more than one file
+              or option in a form input.
+
+              Usage in this project:
+              Used on the media upload input to allow multiple audition files.
+              -->
+
+              <input id="media" name="media" type="file" multiple />
+              <p class="help">
+                You can select multiple files (clips, photos, etc.).
+              </p>
+            </div>
+          </fieldset>
+
+          <button class="btn btn-primary" type="submit">Submit</button>
+          <p class="help">
+            * This form is for demonstration purposes only and does not actually
+            submit data.
+          </p>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>L.A.S. Indoor Percussion</p>
+      </div>
+    </footer>
+  </body>
+</html>
