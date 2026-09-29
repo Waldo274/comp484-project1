@@ -1,183 +1,209 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>L.A.S. Indoor Percussion | Home</title>
-    <link rel="stylesheet" href="css/styles.css" />
-  </head>
-  <body>
-    <header>
-      <div class="container nav">
-        <a class="brand" href="index.html">
-          <span class="brand-badge" aria-hidden="true"></span>
-          L.A.S. Indoor Percussion
-        </a>
-        <nav class="nav-links" aria-label="Primary">
-          <a href="index.html">Home</a>
-          <a href="shows.html">Shows</a>
-          <a href="techniques.html">Techniques</a>
-          <a href="contact.html">Contact</a>
-        </nav>
-      </div>
-    </header>
 
-    <main class="main">
-      <div class="container">
-        <section class="hero" aria-labelledby="hero-title">
-          <div class="hero-inner">
-            <div>
-              <h1 id="hero-title">L.A.S. Indoor Percussion</h1>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>L.A.S. Indoor Percussion | Home</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
 
-              <p>
-                L.A.S. Indoor Percussion is an Independent World Class ensemble
-                committed to developing disciplined performers through
-                competitive excellence, musical clarity, and ensemble
-                accountability.
-              </p>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-badge" aria-hidden="true"></span>
+        L.A.S. Indoor Percussion
+      </a>
+      <!--
+      Attribute: aria-label
+      MDN: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-label
 
-              <p>
-                Competing in both Winter Guard International (WGI) and the
-                Southern California Percussion Alliance (SCPA), the ensemble
-                focuses on performance precision, visual integration, and
-                sustained musical growth across every competitive season.
-              </p>
+      Description:
+      The aria-label attribute provides an accessible name for an element.
 
-              <div class="hero-meta">
-                <span class="pill">
-                  Established:
-                  <strong><time datetime="2022">2022</time></strong>
-                </span>
+      Usage in this project:
+      Used on the main navigation to identify it as the primary navigation
+      for assistive technologies.
+      -->
+      <nav class="nav-links" aria-label="Primary">
+        <!--
+        Attribute: aria-current
+        MDN: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-current
 
-                <span class="pill"> Circuit: <strong>WGI & SCPA</strong> </span>
+        Description:
+        The aria-current attribute identifies the current item within a group
+        of related items.
 
-                <span class="pill">
-                  Class: <strong>Independent World</strong>
-                </span>
-              </div>
+        Usage in this project:
+        Used in the navigation to identify Home as the current page.
+        -->
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shows.html">Shows</a>
+        <a href="techniques.html">Techniques</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-              <div class="cta-row">
-                <a class="btn btn-primary" href="shows.html">View Seasons</a>
-                <a class="btn" href="contact.html">Audition Info</a>
-              </div>
+  <main class="main">
+    <div class="container">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <div>
+            <h1 id="hero-title">L.A.S. Indoor Percussion</h1>
+
+            <p>
+              L.A.S. Indoor Percussion is an Independent World Class ensemble
+              committed to developing disciplined performers through
+              competitive excellence, musical clarity, and ensemble
+              accountability.
+            </p>
+
+            <p>
+              Competing in both Winter Guard International (WGI) and the
+              Southern California Percussion Alliance (SCPA), the ensemble
+              focuses on performance precision, visual integration, and
+              sustained musical growth across every competitive season.
+            </p>
+
+            <div class="hero-meta">
+              <span class="pill">
+                Established:
+                <strong>2022</strong>
+              </span>
+
+              <span class="pill"> Circuit: <strong>WGI & SCPA</strong> </span>
+
+              <span class="pill">
+                Class: <strong>Independent World</strong>
+              </span>
             </div>
 
-            <div class="panel">
-              <h2 class="section-title">Competitive Achievements</h2>
-
-              <h3>2022 Season</h3>
-              <ul>
-                <li>
-                  <!-- 
-                  Element: <time>
-                  MDN: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/time
-
-                  Description:
-                  The <time> element represents a specific period in time or date.
-
-                  Usage in this project:
-                  Used in the Home and Shows pages to mark competitive seasons
-                  and championship dates for L.A.S. Indoor Percussion.
-                  -->
-                  <time datetime="2022-04">April 2022</time> - SCPA
-                  Championships PIO - Silver Medalist
-                </li>
-                <li>
-                  <time datetime="2022-04">April 2022</time> - WGI World
-                  Championships PIO - 6th Place Finalist
-                </li>
-              </ul>
-
-              <h3>2023 Season</h3>
-              <ul>
-                <li>
-                  <time datetime="2023-04">April 2023</time> - SCPA
-                  Championships PIO - Gold Medalist
-                </li>
-                <li>
-                  <time datetime="2023-04">April 2023</time> - WGI World
-                  Championships PIO - Gold Medalist
-                </li>
-              </ul>
-
-              <h3>2024 Season</h3>
-              <ul>
-                <li>
-                  <time datetime="2024-04">April 2024</time> - SCPA
-                  Championships PIO - Gold Medalist
-                </li>
-                <li>
-                  <time datetime="2024-04">April 2024</time> - WGI World
-                  Championships PIO - Gold Medalist
-                </li>
-              </ul>
-
-              <h3>2025 Season</h3>
-              <ul>
-                <li>
-                  <time datetime="2025-04">April 2025</time> - SCPA
-                  Championships PIW - Finalist
-                </li>
-                <li>
-                  <time datetime="2025-04">April 2025</time> - WGI World
-                  Championships PIW - Finalist
-                </li>
-              </ul>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="shows.html">View Seasons</a>
+              <a class="btn" href="contact.html">Audition Info</a>
             </div>
           </div>
-        </section>
 
-        <h2 class="section-title">Core Values</h2>
+          <div class="panel">
+            <h2 class="section-title">Competitive Achievements</h2>
 
-        <section class="grid">
-          <article class="card">
-            <h3>Excellence</h3>
-            <p>
-              Every rehearsal is approached with discipline and attention to
-              detail, striving for clarity in sound, movement, and ensemble
-              timing.
-            </p>
-          </article>
+            <h3>2022 Season</h3>
+            <ul>
+              <li>
+                April 2022 - SCPA
+                Championships PIO - Silver Medalist
+              </li>
+              <li>
+                April 2022 - WGI World
+                Championships PIO - 6th Place Finalist
+              </li>
+            </ul>
 
-          <article class="card">
-            <h3>Inclusivity</h3>
-            <p>
-              L.A.S. fosters an environment where performers of all backgrounds
-              are welcomed and supported in their artistic development.
-            </p>
-          </article>
+            <h3>2023 Season</h3>
+            <ul>
+              <li>
+                April 2023 - SCPA
+                Championships PIO - Gold Medalist
+              </li>
+              <li>
+                April 2023 - WGI World
+                Championships PIO - Gold Medalist
+              </li>
+            </ul>
 
-          <article class="card">
-            <h3>Integrity</h3>
-            <p>
-              Accountability and responsibility define our rehearsal culture and
-              competitive preparation.
-            </p>
-          </article>
+            <h3>2024 Season</h3>
+            <ul>
+              <li>
+                April 2024 - SCPA
+                Championships PIO - Gold Medalist
+              </li>
+              <li>
+                April 2024 - WGI World
+                Championships PIO - Gold Medalist
+              </li>
+            </ul>
 
-          <article class="card">
-            <h3>Leadership</h3>
-            <p>
-              Members are developed as leaders both within the ensemble and in
-              their communities beyond the activity.
-            </p>
-          </article>
+            <h3>2025 Season</h3>
+            <ul>
+              <li>
+                April 2025 - SCPA
+                Championships PIW - Finalist
+              </li>
+              <li>
+                April 2025 - WGI World
+                Championships PIW - Finalist
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
 
-          <article class="card">
-            <h3>Respect</h3>
-            <p>
-              Mutual respect is the foundation of collaboration, growth, and
-              sustained success.
-            </p>
-          </article>
-        </section>
-      </div>
-    </main>
+      <h2 class="section-title">Core Values</h2>
 
-    <footer>
-      <div class="container">
-        <p>L.A.S. Indoor Percussion</p>
-      </div>
-    </footer>
-  </body>
+      <section class="grid">
+        <article class="card">
+          <h3>Excellence</h3>
+          <p>
+            Every rehearsal is approached with discipline and attention to
+            detail, striving for clarity in sound, movement, and ensemble
+            timing.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Inclusivity</h3>
+          <p>
+            L.A.S. fosters an environment where performers of all backgrounds
+            are welcomed and supported in their artistic development.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Integrity</h3>
+          <p>
+            Accountability and responsibility define our rehearsal culture and
+            competitive preparation.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Leadership</h3>
+          <p>
+            Members are developed as leaders both within the ensemble and in
+            their communities beyond the activity.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Respect</h3>
+          <p>
+            Mutual respect is the foundation of collaboration, growth, and
+            sustained success.
+          </p>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <!--
+      Element: <bdi>
+      MDN: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/bdi
+
+      Description:
+      The <bdi> element isolates text from the text direction of the
+      content surrounding it.
+
+      Usage in this project:
+      Used around the ensemble name in the footer so that its text direction
+      is isolated from surrounding content.
+      -->
+      <p>Ensemble: <bdi>L.A.S. Indoor Percussion</bdi></p>
+    </div>
+  </footer>
+</body>
+
 </html>

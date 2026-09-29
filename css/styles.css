@@ -1,11 +1,9 @@
 :root {
   --bg: #0b0f14;
   --panel: #0f1620;
-  --panel-2: #111b27;
   --text: #e7eef7;
   --muted: #b7c3d1;
   --accent: #ff2d2d;
-  --accent-2: #ff5c5c;
   --border: rgba(231, 238, 247, 0.12);
   --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
   --radius: 16px;
@@ -89,6 +87,11 @@ header {
   background: rgba(255, 45, 45, 0.08);
   transform: translateY(-1px);
   outline: none;
+}
+.nav-links a[aria-current="page"] {
+  color: var(--text);
+  border-color: rgba(255, 45, 45, 0.55);
+  background: rgba(255, 45, 45, 0.12);
 }
 
 .main {
@@ -207,16 +210,6 @@ header {
   color: var(--muted);
 }
 
-.card a {
-  color: var(--text);
-  text-decoration: none;
-}
-
-.card a:hover {
-  text-decoration: underline;
-  text-decoration-color: rgba(255, 45, 45, 0.7);
-}
-
 /* Content blocks */
 .panel {
   border: 1px solid var(--border);
@@ -228,12 +221,6 @@ header {
 .kicker {
   color: var(--muted);
   margin-top: 0;
-}
-
-hr.divider {
-  border: none;
-  border-top: 1px solid var(--border);
-  margin: 18px 0;
 }
 
 /* Form */
@@ -271,6 +258,11 @@ input, select, textarea {
   background: rgba(11, 15, 20, 0.85);
   color: var(--text);
   outline: none;
+}
+
+input[readonly] {
+  opacity: 0.75;
+  cursor: default;
 }
 
 input:focus, select:focus, textarea:focus {

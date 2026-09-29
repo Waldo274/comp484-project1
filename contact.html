@@ -17,7 +17,7 @@
           <a href="index.html">Home</a>
           <a href="shows.html">Shows</a>
           <a href="techniques.html">Techniques</a>
-          <a href="contact.html">Contact</a>
+          <a href="contact.html" aria-current="page">Contact</a>
         </nav>
       </div>
     </header>
@@ -30,44 +30,32 @@
           include any performance media.
         </p>
 
-        <!-- 
-        Attribute: novalidate
-        MDN: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form#novalidate
 
-        Description:
-        The novalidate attribute disables the browser's built-in form validation.
-
-        Usage in this project:
-        Applied to the main form element.
-        -->
-
-        <form action="#" method="post" novalidate>
-          <!-- 
-          Element: <fieldset>
-          MDN: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset
-
-          Description:
-          The <fieldset> element groups related form controls together.
-
-          Usage in this project:
-          Used to separate Contact Information and Audition Materials
-          into structured sections within the form.
-          -->
-
+        <form action="#" method="post">
           <fieldset>
-            <!-- 
-            Element: <legend>
-            MDN: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/legend
+            <legend>Contact Info</legend>
+            <!--
+            Attribute: readonly
+            MDN: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/readonly
 
             Description:
-            The <legend> element provides a caption for a <fieldset>.
+            The readonly attribute prevents the user from changing the value
+            of a form control while still allowing the value to be displayed.
 
             Usage in this project:
-            Used to label each section of the audition/contact form.
+            Used on the ensemble input to display which ensemble the contact
+            form is for without allowing the user to change it.
             -->
-
-            <legend>Contact Info</legend>
-
+            <div>
+              <label for="ensemble">Ensemble</label>
+              <input
+                id="ensemble"
+                name="ensemble"
+                type="text"
+                value="L.A.S. Indoor Percussion"
+                readonly
+              />
+            </div>
             <div>
               <label for="name">Name</label>
               <input
@@ -81,24 +69,11 @@
 
             <div>
               <label for="email">Email</label>
-              <!-- 
-              Attribute: pattern
-              MDN: https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/pattern
-
-              Description:
-              The pattern attribute defines a regular expression that input
-              values must match.
-
-              Usage in this project:
-              Used on the email input field to demonstrate validation formatting.
-              -->
-
               <input
                 id="email"
                 name="email"
                 type="email"
                 placeholder="name@example.com"
-                pattern=".+@.+\..+"
                 required
               />
               <p class="help">Example format: name@example.com</p>
@@ -142,21 +117,9 @@
 
             <div>
               <label for="media">Upload media (optional)</label>
-              <!-- 
-              Attribute: multiple
-              MDN: https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/multiple
-
-              Description:
-              The multiple attribute allows users to select more than one file
-              or option in a form input.
-
-              Usage in this project:
-              Used on the media upload input to allow multiple audition files.
-              -->
-
-              <input id="media" name="media" type="file" multiple />
+              <input id="media" name="media" type="file" />
               <p class="help">
-                You can select multiple files (clips, photos, etc.).
+                You can upload a file here (clip, photo, etc.).
               </p>
             </div>
           </fieldset>
